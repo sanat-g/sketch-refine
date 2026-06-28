@@ -1,0 +1,23 @@
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Large captured model traces from new local runs
+outputs/qwen_traces/*.pt
+outputs/archive/qwen_traces/*.pt
+
+# Temporary/local outputs
+outputs/tmp/
+outputs/temp/
+*.tmp
+*.log
+
+# Archived local/intermediate outputs
+outputs/archive/

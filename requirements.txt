@@ -1,0 +1,9 @@
+torch
+triton
+transformers
+accelerate
+safetensors
+pandas
+numpy
+matplotlib
+pytest
